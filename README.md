@@ -1,30 +1,21 @@
 # DSA Journey 🚀
 
-My journey of learning Data Structures and Algorithms using C++.
+Welcome to my Data Structures and Algorithms (DSA) learning repository.
 
-## Day 1 – Arrays
+## About This Repository
 
-**Problems Solved:**
+This repository documents my journey of learning and practicing Data Structures and Algorithms using C++.
 
-1. Find Smallest Element in an Array
-2. Find Largest Element in an Array
-3. Linear Search in an Array
-4. Reverse an Array using Two Pointers
+My goal is to strengthen problem-solving skills, understand core DSA concepts, and prepare for technical interviews.
 
-**Concepts Learned:**
-- Array Traversal
-- Minimum and Maximum Element
-- Linear Search
-- Two-Pointer Approach
-- Swapping Array Elements
+## Repository Structure
+
+- **01-Arrays:** Array concepts, daily learning updates, and problem solutions.
+- **02-Strings:** String concepts and problem solutions.
+- **03-Searching-Sorting:** Searching and sorting algorithms.
+- More topics will be added as I progress.
 
 ## Language
 - C++
 
-## My Goal
-- Strengthen problem-solving skills.
-- Practice DSA consistently.
-- Solve 200–300 coding problems.
-- Prepare for technical interviews.
-
-*Consistency over perfection! 💪*
+**Learning consistently, one problem at a time.** 💪

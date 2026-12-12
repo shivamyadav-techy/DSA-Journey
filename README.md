@@ -1,30 +1,30 @@
 # DSA Journey 🚀
 
-Welcome to my Data Structures and Algorithms learning journey!
+My journey of learning Data Structures and Algorithms using C++.
 
-I am practicing DSA using **C++** to improve my problem-solving skills and strengthen my programming fundamentals.
+## Day 1 – Arrays
 
-## 📚 Topics Covered
+**Problems Solved:**
 
-### 01. Arrays
+1. Find Smallest Element in an Array
+2. Find Largest Element in an Array
+3. Linear Search in an Array
+4. Reverse an Array using Two Pointers
 
-- Finding Smallest and Largest Element in an Array
-- Linear Search in an Array
-- Reversing an Array using the Two-Pointer Approach
+**Concepts Learned:**
+- Array Traversal
+- Minimum and Maximum Element
+- Linear Search
+- Two-Pointer Approach
+- Swapping Array Elements
 
-## 🎯 Goals
+## Language
+- C++
 
-- Build strong problem-solving skills.
+## My Goal
+- Strengthen problem-solving skills.
 - Practice DSA consistently.
 - Solve 200–300 coding problems.
 - Prepare for technical interviews.
 
-## 🛠️ Language
-
-- C++
-
-## 📅 Progress
-
-- Day 01: Started learning Arrays and solved basic array problems.
-
-Consistency over perfection! 💪
+*Consistency over perfection! 💪*
